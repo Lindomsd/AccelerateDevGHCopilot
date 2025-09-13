@@ -11,3 +11,4 @@ public enum CommonActions
     ReturnLoanedBook = 16,
     ExtendLoanedBook = 32
 }
+SearchBooks = 64
